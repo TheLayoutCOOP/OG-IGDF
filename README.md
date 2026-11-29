@@ -4,4 +4,5 @@
 Geometry Dash Texture Pack
 
 Go to TheLayoutCOOP's newest source code : [ImprovementGDF](https://github.com/TheLayoutCOOP/ImprovementGDF)
-or visit my account [OppositionStridentCrisis](https://github.com/OppositionStridentCrisis)
+
+visit my account [OppositionStridentCrisis](https://github.com/OppositionStridentCrisis)

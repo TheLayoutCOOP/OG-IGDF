@@ -1,4 +1,4 @@
 # OG-IGDF
-*NOTE : This version was made by OppositionStridentCrisis while planning make an new texture pack, this responsitory will never added a new release or any changes commit README.md, this responsitory has been copied and republic by TheLayoutCOOP*
+*NOTE : This version was originally created by OppositionStridentCrisis while planning make a new texture pack. This responsitory archived and never receive new release updated*
 
 Geometry Dash Texture Pack
